@@ -21,26 +21,18 @@ nav {
   display: flex; align-items: center; gap: 28px;
 }
 nav .brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 600; margin-right: auto; }
-nav .brand img { width: 30px; height: 30px; }
 nav a { color: var(--dim); font-size: 15px; }
 nav a:hover { color: var(--text); text-decoration: none; }
 
 .hero { text-align: center; padding: 56px 24px 40px; }
+.home nav { justify-content: flex-end; width: 100%; }
+.home { min-height: 100vh; display: flex; flex-direction: column; }
+.home .hero { margin: auto 0; padding-bottom: 120px; }
 .hero .icon { width: 128px; height: 128px; margin: 0 auto 28px; }
 h1 { font-size: clamp(40px, 7vw, 68px); line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 18px; }
 .lead { font-size: 21px; color: var(--dim); max-width: 640px; margin: 0 auto; }
 .soon { display: inline-block; margin-top: 30px; padding: 10px 20px; border: 1px solid var(--line); border-radius: 999px; color: var(--dim); font-size: 15px; }
 
-.shot { max-width: 1080px; margin: 24px auto; padding: 0 24px; }
-.shot img { border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55); }
-.shot p { text-align: center; color: var(--dim); font-size: 15px; margin: 14px 0 0; }
-
-.features {
-  max-width: 1080px; margin: 72px auto; padding: 0 24px;
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 36px 44px;
-}
-.features h3 { margin: 0 0 6px; font-size: 19px; }
-.features p { margin: 0; color: var(--dim); }
 
 .page { max-width: 720px; margin: 0 auto; padding: 40px 24px 64px; }
 .page h1 { font-size: 44px; }
